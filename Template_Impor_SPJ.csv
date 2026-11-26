@@ -1,0 +1,7 @@
+﻿nomor_spj,tanggal,kode_sub_kegiatan,kode_rekening,uraian,jumlah,vendor,catatan
+"SPJ/APTIKA/DOMAIN/001/2026","2026-02-10","2.16.03.1.01.0004","5.1.02.02.015.00002","Pembayaran Sewa Lisensi Domain & SSL Cloudflare Pemprov Kalbar","50000000","PT. Cloudflare Indonesia Tech","Termin I Sewa Lisensi Domain"
+"SPJ/APTIKA/INET/002/2026","2026-02-25","2.16.03.1.02.0032","5.1.02.02.001.00063","Pembayaran Langganan Bandwidth Internet Seluruh OPD Pemprov Kalbar","800000000","PT. Telkom Indonesia (Persero) Tbk","Tagihan Rutin Internet TW I"
+"SPJ/APTIKA/APLIKASI/003/2026","2026-03-05","2.16.03.1.02.0033","5.1.02.02.015.00002","Pembayaran Sewa Lisensi Server Development Aplikasi Khusus SPBE","35000000","PT. Oracle Indonesia Solusindo","Lisensi Pengembangan Aplikasi"
+"SPJ/APTIKA/SPBE/004/2026","2026-03-18","2.16.03.1.02.0034","5.1.02.02.009.00014","Pembayaran Termin 1 Konsultansi Penyusunan Arsitektur SPBE","50000000","PT. Konsultan Transformasi Digital Nusantara","Termin 1 (Progress 30%)"
+"SPJ/APTIKA/LITERASI/005/2026","2026-04-12","2.16.03.1.02.0035","5.2.06.01.001.00005","Pembayaran Termin 1 Modal Software Aplikasi Govirtual Kalbar","150000000","PT. Kreasi Digital Utama","Termin 1 Pengembangan Aplikasi"
+"SPJ/APTIKA/DATACENTER/006/2026","2026-05-20","2.16.03.1.02.0037","5.1.02.02.015.00002","Pembayaran Sewa Lisensi Server & Firewall Pusat Kendali Data Center","65000000","PT. Solusi Jaringan Mandiri","Lisensi Keamanan Data Center"
